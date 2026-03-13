@@ -1,0 +1,41 @@
+*{
+    text-align: center;
+}
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url(imagens/imagem\ de\ fundo.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.caixa1 {
+    display: flex;
+    justify-content: center;
+}
+.imagem img {
+    width: 600px;
+}
+.caixa1 div {
+    background-color: red;
+    padding: 10px;
+    margin: 10px;
+}
+.caixa2 {
+    display: flex;
+    justify-content: center;
+}
+.caixa2 div {
+    background-color: blue;
+    padding: 10px;
+    margin: 10px;
+}
+.Wolverine img{width: 700px;}
+.Hulk img{width: 700px;}
+.MulherMaravilha img{width: 650px;}
+.Batman img{width: 800px;}
+
+.imagem:hover {
+    transform: scale(1.1);
+}
